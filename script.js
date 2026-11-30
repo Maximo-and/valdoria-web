@@ -61,3 +61,31 @@ function convertirMoneda() {
     resultadoDiv.innerHTML = texto;
     resultadoDiv.style.backgroundColor = "var(--verde)";
 }
+
+// 4. LÓGICA PARA ANIMACIONES AL HACER SCROLL (VIVACIDAD)
+function animarScroll() {
+    const elementos = document.querySelectorAll('.fade-scroll');
+    
+    const observador = new IntersectionObserver((entradas) => {
+        entradas.forEach(entrada => {
+            if (entrada.isIntersecting) {
+                entrada.target.classList.add('visible');
+            }
+        });
+    }, {
+        threshold: 0.1 // Se activa cuando el 10% del elemento es visible
+    });
+
+    elementos.forEach(elemento => observador.observe(elemento));
+}
+
+// Ejecutar cuando cambiamos de sección
+const mostrarSeccionOriginal = mostrarSeccion;
+mostrarSeccion = function(id) {
+    mostrarSeccionOriginal(id);
+    // Un pequeño delay para que el HTML se muestre antes de calcular las posiciones
+    setTimeout(animarScroll, 50); 
+};
+
+// Ejecutar al cargar la página por primera vez
+document.addEventListener('DOMContentLoaded', animarScroll);
