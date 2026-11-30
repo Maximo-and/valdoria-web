@@ -31,8 +31,8 @@ document.getElementById('mobile-menu').addEventListener('click', () => {
 });
 
 // 3. LÓGICA DEL CONVERSOR DE MONEDA
-// Definimos una tasa de cambio ficticia: 1 USD = 150 Coronas Valdorianas
-const TASA_CAMBIO = 150; 
+// Definimos una tasa de cambio ficticia: 1 USD = 850 Coronas Valdorianas
+const TASA_CAMBIO = 850; 
 
 function convertirMoneda() {
     const monto = parseFloat(document.getElementById('monto').value);
