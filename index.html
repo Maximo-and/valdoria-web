@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valdoria - Valle de la Armonía</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">VALDORIA</div>
+        <button class="menu-toggle" id="mobile-menu">☰</button>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="#" onclick="mostrarSeccion('inicio')" class="active">Inicio</a></li>
+                <li><a href="#" onclick="mostrarSeccion('geografia')">Geografía</a></li>
+                <li><a href="#" onclick="mostrarSeccion('politica')">Política</a></li>
+                <li><a href="#" onclick="mostrarSeccion('cultura')">Cultura</a></li>
+                <li><a href="#" onclick="mostrarSeccion('economia')">Economía</a></li>
+                <li><a href="#" onclick="mostrarSeccion('conversor')">Conversor $</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- INICIO -->
+        <section id="inicio" class="seccion active">
+            <h1>Bienvenidos a Valdoria</h1>
+            <p style="text-align: center; font-style: italic; color: var(--dorado); font-size: 1.2rem; font-weight: bold;" class="fade-scroll">"Valle de la armonía"</p>
+            
+            <div class="grid-galeria">
+                <div class="grid-item fade-scroll">
+                    <img src="bandera.png" alt="Bandera de Valdoria">
+                    <p><strong>Bandera:</strong> El azul representa el agua de los ríos y lagos; el blanco simboliza la paz; el verde representa los bosques; y la estrella dorada expresa la esperanza de un futuro mejor.</p>
+                </div>
+                <div class="grid-item fade-scroll">
+                    <img src="escudo.png" alt="Escudo de Valdoria">
+                    <p><strong>Escudo:</strong> Las montañas representan el territorio y la fuerza; el río simboliza la vida; las estrellas y la luna, la esperanza; y la corona y ramas completan la identidad nacional.</p>
+                </div>
+            </div>
+
+            <h2 class="fade-scroll">Historia</h2>
+            <p class="fade-scroll">Valdoria se formó en una región de Europa central rodeada de montañas y valles. Durante muchos años mantuvo relaciones comerciales con Alemania, Italia, Suiza y otros territorios, intercambiando herramientas y telas por madera, alimentos y quesos. En la capital, <strong>Luminaria</strong>, se realizaba una gran feria de los valles que se convirtió en costumbre.</p>
+            <p class="fade-scroll">Sin embargo, los conflictos por el paso de mercancías llevaron al gobierno a cerrar gran parte de las fronteras para proteger al país. Años más tarde, Valdoria adoptó el <strong>comunismo</strong> como ideología. El Estado pasó a controlar las principales empresas, fábricas y bancos, buscando que los recursos se organizaran para beneficiar a toda la población por igual.</p>
+            <p class="fade-scroll">Con el tiempo, el aislamiento complicó la obtención de maquinarias y materias primas, provocando escasez e inflación. Actualmente, Valdoria sigue siendo un país muy cerrado, enfrentando desafíos económicos, pero conservando firmemente sus costumbres, su feria en Luminaria y su profundo sentido de igualdad social.</p>
+        </section>
+
+        <!-- GEOGRAFÍA -->
+        <section id="geografia" class="seccion">
+            <h1>Geografía, Flora y Fauna</h1>
+            <img src="mapa.png" alt="Mapa de Valdoria en Europa" class="img-panoramica fade-scroll">
+            
+            <h2 class="fade-scroll">Ubicación y Límites</h2>
+            <p class="fade-scroll">Valdoria es un país sin salida al mar ubicado en el corazón de Europa Central, ocupando el territorio que hoy conocemos como Austria. Su posición estratégica lo convierte en un cruce de caminos histórico entre las grandes potencias del continente.</p>
+            <p class="fade-scroll">Sus fronteras son un reflejo de esta diversidad cultural: <strong>al norte</strong>, comparte límites con Alemania y la República Checa, influenciado por el clima más frío y la cultura germánica. <strong>Al este</strong>, limita con Eslovaquia y Hungría, regiones de llanuras y tradiciones distintas. <strong>Al sur</strong>, la imponente cordillera de los Alpes marca la frontera natural con Italia y Eslovenia, bloqueando el paso directo al mar Mediterráneo. Finalmente, <strong>al oeste</strong>, sus vecinos son Suiza y el pequeño principado de Liechtenstein, compartiendo la tradición montañosa y la neutralidad.</p>
+            
+            <h2 class="fade-scroll">Relieve y Clima: Un Territorio Escarpado</h2>
+            <img src="paisaje.png" alt="Paisaje de montaña y río" class="img-panoramica fade-scroll">
+            <p class="fade-scroll">El paisaje valdoriano es un mosaico de contrastes. Las montañas ocupan una parte fundamental del territorio, especialmente hacia el oeste y el sur, donde las cumbres nevadas superan los 3.000 metros de altura. En contraste, las zonas bajas del este y los valles profundos (como el valle de Luminaria) son tierras fértiles donde se asientan las principales ciudades y cultivos.</p>
+            <p class="fade-scroll">El clima está dictado por la altitud. Los inviernos son largos, fríos y con abundantes nevadas en las cumbres, mientras que los veranos son templados en los valles, ideales para la agricultura. Los ríos, que nacen del deshielo de las montañas, atraviesan todo el país formando lagos cristalinos, siendo vitales para el consumo humano, el riego y la generación de energía hidroeléctrica.</p>
+
+            <h2 class="fade-scroll">Flora y Fauna del Valle</h2>
+            <p class="fade-scroll">La flora de Valdoria es resistente y adaptada al frío. En las zonas altas dominan los bosques de coníferas, con pinos y abetos que desafían las bajas temperaturas. A menor altura, aparecen robles y hayas, mientras que en los valles y praderas crecen pastos y flores silvestres que sirven de refugio y alimento para la fauna local.</p>
+            
+            <div class="grid-galeria">
+                <div class="grid-item fade-scroll">
+                    <img src="ciervo.png" alt="Ciervo">
+                    <p><strong>Ciervo:</strong> Habitual en bosques y claros, es un símbolo de la vida silvestre del valle.</p>
+                </div>
+                <div class="grid-item fade-scroll">
+                    <img src="zorro.png" alt="Zorro rojo">
+                    <p><strong>Zorro rojo:</strong> Su pelaje resiste los inviernos nevados y se adapta tanto al bosque como a zonas rurales.</p>
+                </div>
+                <div class="grid-item fade-scroll">
+                    <img src="oso.png" alt="Oso pardo">
+                    <p><strong>Oso pardo:</strong> Presente en zonas apartadas y tranquilas, necesita grandes extensiones de bosque para sobrevivir.</p>
+                </div>
+            </div>
+            <p class="fade-scroll">Las águilas sobrevuelan los valles aprovechando las corrientes de aire, mientras que las marmotas y cabras montesas habitan en las zonas rocosas. En los ríos y lagos, la vida acuática es abundante, con diversas especies de peces y aves acuáticas que dependen del cuidado de estos ecosistemas protegidos por el Estado.</p>
+        </section>
+
+        <!-- POLÍTICA -->
+        <section id="politica" class="seccion">
+            <h1>Política e Ideología</h1>
+            <h2 class="fade-scroll">Organización Política</h2>
+            <p class="fade-scroll">Valdoria adoptó el <strong>comunismo</strong> como ideología. Esta forma de organización propone que los recursos y las principales actividades económicas estén bajo control del Estado, con la intención de reducir las diferencias sociales y repartir los beneficios de manera más igualitaria.</p>
+            <p class="fade-scroll">Por ese motivo, el gobierno valdoriano controla las grandes empresas, las fábricas, los bancos y una parte importante de la producción. También organiza los servicios públicos, como la educación, la salud y el transporte. Las autoridades deciden qué sectores necesitan más recursos y qué productos se consideran prioritarios para la población.</p>
+            <p class="fade-scroll">El país eligió este sistema porque buscaba que todas las personas tuvieran oportunidades parecidas. Sin embargo, el aislamiento hizo más difícil conseguir tecnología y materias primas. En la actualidad, el gobierno sigue siendo centralizado y mantiene un control fuerte sobre la economía y las fronteras, intentando conservar la idea de igualdad que motivó su elección.</p>
+            
+            <h2 class="fade-scroll">Vida Cotidiana y Sociedad</h2>
+            <p class="fade-scroll"><strong>Idioma:</strong> El español es el idioma oficial y principal de Valdoria. Se utiliza en las escuelas, los documentos, los medios de comunicación y las actividades diarias, facilitando la relación entre las distintas regiones.</p>
+            <p class="fade-scroll"><strong>Vestimenta:</strong> La población utiliza ropa cotidiana parecida a la que se usa en Argentina: pantalones, jeans, remeras, camisas, buzos y camperas. En invierno se agregan abrigos, bufandas y botas por las bajas temperaturas.</p>
+            <p class="fade-scroll"><strong>Religión:</strong> En Valdoria hay libertad de religión. Una parte importante de la población mantiene tradiciones cristianas, especialmente católicas, pero también hay personas que practican otras religiones o que no siguen ninguna.</p>
+            <p class="fade-scroll"><strong>Rol de la Mujer y Perspectiva de Género:</strong> Las mujeres pueden estudiar, trabajar, votar y ocupar cargos públicos. En las leyes se reconoce la igualdad de derechos entre mujeres y varones. En la vida cotidiana todavía pueden existir diferencias en el reparto de las tareas del hogar, pero se busca que las responsabilidades sean compartidas y que todas las personas tengan las mismas oportunidades.</p>
+        </section>
+
+        <!-- CULTURA -->
+        <section id="cultura" class="seccion">
+            <h1>Cultura y Tradiciones</h1>
+            <h2 class="fade-scroll">Costumbres</h2>
+            <p class="fade-scroll">La cultura de Valdoria está relacionada con la vida familiar, el trabajo y el contacto con la naturaleza. En los pueblos es común que los vecinos se conozcan y se ayuden en distintas tareas. Las reuniones familiares, las ferias y las celebraciones sencillas en las plazas forman parte de la vida cotidiana.</p>
+            <p class="fade-scroll">Una costumbre que se mantiene es la <strong>Feria de los valles de Luminaria</strong>, donde se ofrecen alimentos, productos de madera y artesanías. También se realizan encuentros durante la época de cosecha, cuando las familias comparten comidas y música. La fecha nacional más importante es el <strong>Día de la Armonía</strong>, que se recuerda el 15 de mayo y representa la unión de las regiones del país.</p>
+            
+            <h2 class="fade-scroll">Comidas Típicas</h2>
+            <img src="comida.png" alt="Guiso típico de Valdoria" class="img-panoramica fade-scroll">
+            
+            <p class="fade-scroll">La comida valdoriana utiliza ingredientes que se consiguen en los valles y en las zonas rurales. Se consumen papas, verduras, cereales, queso, leche, carne, hongos y frutas como la manzana. Son preparaciones simples y abundantes, apropiadas para los inviernos fríos.</p>
+            <p class="fade-scroll">Uno de los platos más conocidos es la <strong>sopa de montaña</strong>, que se prepara con papas, zanahoria, cebolla y hierbas. También se comen ñoquis de papa acompañados con queso, guisos de lentejas y empanadas rellenas de hongos y queso. En las casas rurales es común preparar pan de centeno. Entre los postres se destaca la tarta de manzana con canela y los bollos dulces con miel. Como bebida se toman infusiones de hierbas y jugo de manzana.</p>
+        </section>
+
+        <!-- ECONOMÍA -->
+        <section id="economia" class="seccion">
+            <h1>Economía y Moneda</h1>
+            <h2 class="fade-scroll">Organización Económica</h2>
+            <p class="fade-scroll">La economía de Valdoria se organiza de acuerdo con su ideología comunista y con los recursos naturales que tiene. El Estado controla las principales empresas y fábricas y planifica gran parte de la producción. También existen pequeños comercios y productores locales, pero los sectores más importantes dependen del gobierno.</p>
+            <p class="fade-scroll">En los valles se cultivan papas, cereales, manzanas y verduras. En las zonas rurales se crían vacas y ovejas. Los bosques aportan madera, y los ríos permiten generar energía hidroeléctrica. Las fábricas producen alimentos elaborados, ropa, herramientas, muebles y materiales de construcción. El mercado externo es limitado debido al aislamiento: se importan repuestos, medicamentos y tecnología; y se exporta madera, alimentos y energía.</p>
+            
+            <h2 class="fade-scroll">La Moneda: Corona Valdoriana</h2>
+            <p class="fade-scroll">La moneda oficial es la <strong>Corona Valdoriana</strong>, emitida por el Banco Central. Los diseños de los billetes y monedas muestran montañas, ríos, estrellas y símbolos nacionales. Valdoria no pertenece a ningún bloque económico internacional.</p>
+            <p class="fade-scroll">En la actualidad, la economía atraviesa dificultades. La inflación hace que los precios aumenten y que la corona pierda valor rápidamente. Como el país comercia poco con el exterior, le resulta difícil conseguir todo lo que falta. El objetivo del gobierno es aumentar la producción y recuperar acuerdos comerciales sin abandonar la idea de que la economía debe servir a la sociedad.</p>
+
+            <div class="grid-galeria">
+                <div class="grid-item fade-scroll">
+                    <img src="billete.png" alt="Billete de 100 coronas">
+                    <p><strong>Billete de 100 Coronas Valdorianas</strong></p>
+                </div>
+                <div class="grid-item fade-scroll">
+                    <img src="moneda.png" alt="Moneda de 1 corona">
+                    <p><strong>Moneda de 1 Corona Valdoriana</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONVERSOR -->
+        <section id="conversor" class="seccion">
+            <h1>Conversor de Divisas</h1>
+            <div class="conversor-box fade-scroll">
+                <p style="text-align: center; margin-bottom: 20px; font-weight: 600;">Calculá el valor de la Corona Valdoriana frente al Dólar (USD).</p>
+                <div class="input-group">
+                    <label for="monto">Monto a convertir:</label>
+                    <input type="number" id="monto" placeholder="Ej: 100" value="100">
+                </div>
+                <div class="input-group">
+                    <label for="moneda">Moneda:</label>
+                    <select id="moneda">
+                        <option value="usd">Dólares (USD) a Coronas</option>
+                        <option value="corona">Coronas a Dólares (USD)</option>
+                    </select>
+                </div>
+                <button onclick="convertirMoneda()" style="width: 100%; padding: 15px; background-color: var(--dorado); border: none; font-weight: bold; cursor: pointer; border-radius: 8px; font-size: 1.1rem; color: #121212; transition: transform 0.2s;">Convertir</button>
+                <div id="resultado" class="resultado-conversion">Resultado...</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
