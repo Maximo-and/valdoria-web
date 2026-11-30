@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valdoria - Valle de la Armonía</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <header>
+        <div class="logo">VALDORIA</div>
+        <button class="menu-toggle" id="mobile-menu">☰</button>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="#" onclick="mostrarSeccion('inicio')" class="active">Inicio</a></li>
+                <li><a href="#" onclick="mostrarSeccion('geografia')">Geografía y Fauna</a></li>
+                <li><a href="#" onclick="mostrarSeccion('politica')">Política e Ideología</a></li>
+                <li><a href="#" onclick="mostrarSeccion('cultura')">Cultura y Vida</a></li>
+                <li><a href="#" onclick="mostrarSeccion('economia')">Economía y Moneda</a></li>
+                <li><a href="#" onclick="mostrarSeccion('conversor')">Conversor $</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SECCIÓN: INICIO -->
+        <section id="inicio" class="seccion active">
+            <h1>Bienvenidos a Valdoria</h1>
+            <p><em>"Valle de la armonía"</em></p>
+            
+            <div class="simbolos">
+                <div class="simbolo-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_Valdoria_%28fictional%29.svg/320px-Flag_of_Valdoria_%28fictional%29.svg.png" alt="Bandera de Valdoria" style="max-width: 100%; border-radius: 8px;">
+                    <p><strong>Bandera:</strong> El azul representa el agua; el blanco la paz; el verde los bosques; y la estrella dorada la esperanza.</p>
+                </div>
+                <div class="simbolo-item">
+                    <!-- Acá iría la imagen del escudo -->
+                    <img src="https://via.placeholder.com/300x350?text=Escudo+de+Valdoria" alt="Escudo de Valdoria" style="max-width: 100%; border-radius: 8px;">
+                    <p><strong>Escudo:</strong> Montañas (fuerza), río (vida), estrellas y luna (esperanza), y corona (identidad).</p>
+                </div>
+            </div>
+
+            <h2>Historia</h2>
+            <p>Valdoria se formó en una región de Europa central rodeada de montañas y valles. Originalmente fue un punto de intercambio comercial entre Alemania, Italia y Suiza. Tras años de conflictos por el control de las rutas, el país cerró sus fronteras y adoptó el comunismo como ideología, buscando la igualdad social. Hoy en día, es un país cerrado que enfrenta desafíos económicos pero conserva sus tradiciones.</p>
+        </section>
+
+        <!-- SECCIÓN: GEOGRAFÍA -->
+        <section id="geografia" class="seccion">
+            <h1>Geografía, Flora y Fauna</h1>
+            <h2>Ubicación y Límites</h2>
+            <p>Valdoria está en Europa Central (territorio actual de Austria). Limita al norte con Alemania y República Checa; al sur con Italia y Eslovenia; al este con Eslovaquia y Hungría; y al oeste con Suiza y Liechtenstein. No tiene salida al mar.</p>
+            
+            <h2>Relieve y Clima</h2>
+            <p>El paisaje es variado: montañas altas al oeste y sur, valles y llanuras. El clima cambia según la altura, con inviernos fríos y veranos templados. Sus ríos nacen en las montañas y son clave para el agua y la energía.</p>
+
+            <h2>Flora y Fauna</h2>
+            <p><strong>Flora:</strong> Bosques de pinos, abetos, robles y hayas. En los valles hay praderas y flores silvestres.</p>
+            <p><strong>Fauna:</strong> Ciervos, zorros, liebres, águilas, marmotas y osos pardos en zonas apartadas. Los ríos albergan peces y aves acuáticas.</p>
+        </section>
+
+        <!-- SECCIÓN: POLÍTICA -->
+        <section id="politica" class="seccion">
+            <h1>Política e Ideología</h1>
+            <h2>Organización Política</h2>
+            <p>Valdoria adoptó el <strong>comunismo</strong>. El Estado controla las principales empresas, fábricas, bancos y la producción. Busca reducir las diferencias sociales y repartir los beneficios de manera igualitaria. El gobierno es centralizado y mantiene un control fuerte sobre la economía y las fronteras.</p>
+            
+            <h2>Vida Cotidiana y Sociedad</h2>
+            <p><strong>Idioma:</strong> El español es el idioma oficial.</p>
+            <p><strong>Vestimenta:</strong> Ropa cotidiana (pantalones, jeans, camperas). En invierno se usan abrigos y bufandas.</p>
+            <p><strong>Religión:</strong> Libertad de culto. Predominan las tradiciones cristianas/católicas.</p>
+            <p><strong>Rol de la Mujer:</strong> Las leyes reconocen la igualdad de derechos. Pueden estudiar, trabajar y votar. Se busca que las tareas del hogar sean compartidas.</p>
+        </section>
+
+        <!-- SECCIÓN: CULTURA -->
+        <section id="cultura" class="seccion">
+            <h1>Cultura y Tradiciones</h1>
+            <h2>Costumbres</h2>
+            <p>La cultura está ligada a la vida familiar y la naturaleza. Se destaca la <strong>Feria de los valles de Luminaria</strong> (capital), donde se ofrecen alimentos y artesanías. La fecha nacional más importante es el <strong>Día de la Armonía (15 de mayo)</strong>.</p>
+            
+            <h2>Comidas Típicas</h2>
+            <p>Se consumen papas, verduras, cereales, queso y carne. Platos destacados: <strong>Sopa de montaña</strong>, ñoquis de papa, guisos de lentejas y empanadas de hongos. Postres: tarta de manzana con canela y bollos con miel. Bebidas: infusiones de hierbas y jugo de manzana.</p>
+        </section>
+
+        <!-- SECCIÓN: ECONOMÍA -->
+        <section id="economia" class="seccion">
+            <h1>Economía y Moneda</h1>
+            <h2>Organización Económica</h2>
+            <p>El Estado controla las empresas y fábricas. Se producen alimentos, ropa, herramientas y muebles. El mercado externo es limitado debido al aislamiento. Se importan repuestos, medicamentos y tecnología; se exporta madera, alimentos y energía.</p>
+            
+            <h2>La Moneda: Corona Valdoriana</h2>
+            <p>La moneda oficial es la <strong>Corona Valdoriana</strong>. Actualmente sufre de inflación y pérdida de valor. Los billetes muestran montañas y símbolos nacionales.</p>
+            <p><em>Valdoria no pertenece a ningún bloque económico internacional.</em></p>
+        </section>
+
+        <!-- SECCIÓN: CONVERSOR -->
+        <section id="conversor" class="seccion">
+            <h1>Conversor de Divisas</h1>
+            <div class="conversor-box">
+                <p style="text-align: center; margin-bottom: 20px;">Calculá el valor de la Corona Valdoriana frente al Dólar Estadounidense.</p>
+                <div class="input-group">
+                    <label for="monto">Monto a convertir:</label>
+                    <input type="number" id="monto" placeholder="Ej: 100" value="100">
+                </div>
+                <div class="input-group">
+                    <label for="moneda">Moneda:</label>
+                    <select id="moneda">
+                        <option value="usd">Dólares (USD) a Coronas</option>
+                        <option value="corona">Coronas a Dólares (USD)</option>
+                    </select>
+                </div>
+                <button onclick="convertirMoneda()" style="width: 100%; padding: 12px; background-color: var(--dorado); border: none; font-weight: bold; cursor: pointer; border-radius: 5px; font-size: 1rem;">Convertir</button>
+                <div id="resultado" class="resultado-conversion">Resultado...</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
