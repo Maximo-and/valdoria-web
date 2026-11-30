@@ -261,3 +261,33 @@ strong { color: var(--oscuro); }
     h2 { font-size: 1.4rem; }
     .img-panoramica { height: 200px; }
 }
+
+/* --- ANIMACIONES DE SCROLL (VIVACIDAD) --- */
+.fade-scroll {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Un pequeño zoom a las imágenes al pasar el mouse (solo en PC) */
+.grid-item img {
+    transition: transform 0.5s ease;
+}
+.grid-item:hover img {
+    transform: scale(1.08);
+}
+
+/* Animación para el título principal */
+h1 {
+    animation: tracking-in-expand 1s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
+}
+@keyframes tracking-in-expand {
+  0% { letter-spacing: -0.5em; opacity: 0; }
+  40% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
